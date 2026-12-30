@@ -1,0 +1,16 @@
+{
+  "name": "street-musicians-site",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "pg": "latest",
+    "react": "latest",
+    "react-calendar-next": "^1.0.4",
+    "react-dom": "latest"
+  }
+}
