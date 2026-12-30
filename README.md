@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Street Musicians Slot Calendar
 
 Небольшой календарь для нашей уличной музыкальной компании.  
@@ -78,3 +79,4 @@ db/index.js — подключение к PostgreSQL
 sql
 DELETE FROM bookings;
 DELETE FROM slots;
+=======
