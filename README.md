@@ -75,7 +75,5 @@ db/index.js — подключение к PostgreSQL
 📌 Примечание
 Слоты генерируются автоматически при первом GET /api/slots, если таблица slots пуста. Чтобы пересоздать слоты — очистите таблицы:
 
-sql
 DELETE FROM bookings;
 DELETE FROM slots;
-=======
